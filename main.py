@@ -20,6 +20,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     text = ENTRY.read_text(encoding="utf-8")
     dest = out / "entry.txt"
+    # Output is byte-identical to entry.txt by construction.
     dest.write_text(text, encoding="utf-8")
     try:
         os.chmod(dest, 0o644)
